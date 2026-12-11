@@ -4,60 +4,43 @@
 James Cook University | 2026  
 Krishna Chaitanya Arugonda
 
-## Module Overview
+## Overview
 
-This module explores the application of bioinformatics
-and metagenomic analysis to marine biological research.
+This repository presents my work from the Marine Genomics module, where I explored bioinformatics techniques for understanding microbial communities in marine environments.
 
-## Workshop Exercises
+## Black Band Disease – Metagenomic Analysis
 
-The workshop exercises cover sequence file formats,
-command-line operations, sequence analysis, genome
-assembly, taxonomy and functional annotation.
+The main project investigates the microbial community associated with Black Band Disease in corals using metagenomic sequencing data.
 
-[Marine Genomics Workshop Repository](https://github.com/KrishnaChaitanya1812/mb5370-workshops)
-
-## Keystone Exercise
-
-### Black Band Disease – Metagenomic Analysis
-
-This project investigates microbial communities
-associated with coral Black Band Disease using
-metagenomic and bioinformatics approaches.
-
-## Analytical Workflow
-
-1. Genome assembly using Flye
-2. Metagenomic binning using MetaBAT2
-3. Genome quality assessment using CheckM
-4. Taxonomic classification using GTDB-Tk
-5. Functional annotation using Prokka
-6. Metabolic pathway reconstruction using MinPath
-
-## Software and Tools
-
-- Bash and Linux
-- R and RStudio
-- Flye
-- MetaBAT2
-- CheckM
-- GTDB-Tk
-- Prokka
-- MinPath
-- Git and GitHub
+The analysis involved genome assembly, metagenomic binning, genome quality assessment, taxonomic classification, gene annotation and metabolic pathway reconstruction.
 
 ## Project Resources
 
-- [BBD Metagenomic Analysis Repository](https://github.com/KrishnaChaitanya1812/bbd-metagenome)
-- [Published Analytical Report](https://krishnachaitanya1812.github.io/MarineGenomics/)
-- [Workshop Repository](https://github.com/KrishnaChaitanya1812/mb5370-workshops)
+- [Black Band Disease analysis report](https://krishnachaitanya1812.github.io/MarineGenomics/)
+- [Metagenomic analysis scripts and workflow](https://github.com/KrishnaChaitanya1812/bbd-metagenome)
+- [Marine Genomics Workshops 1–3](https://github.com/KrishnaChaitanya1812/mb5370-workshops)
+
+## Bioinformatics Tools
+
+| Tool | Application |
+|---|---|
+| Flye | Genome assembly |
+| MetaBAT2 | Metagenomic binning |
+| CheckM | Genome quality assessment |
+| GTDB-Tk | Taxonomic classification |
+| Prokka | Gene annotation |
+| MinPath | Metabolic pathway reconstruction |
+
+## Skills Developed
+
+- Linux command-line operations
+- Biological sequence data handling
+- Genome assembly and binning
+- Microbial taxonomy
+- Functional annotation
+- Reproducible bioinformatics workflows
+- R and R Markdown
 
 ## Acknowledgements
 
-Teaching resources, datasets and original workshop
-materials are acknowledged to the MB5370 teaching
-team at James Cook University.
-
-## Academic ePortfolio
-
-[View my academic ePortfolio](https://sites.google.com/view/krishna-arugonda-mb5370/home)
+This work was undertaken as part of MB5370 at James Cook University, using course-provided datasets, teaching resources and bioinformatics workflows.
